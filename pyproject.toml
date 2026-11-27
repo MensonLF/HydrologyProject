@@ -4,7 +4,21 @@ version = "0.1.0"
 description = "Add your description here"
 requires-python = ">=3.11"
 dependencies = [
-    "jupyterlab>=4.4.9",
+    "folium>=0.20.0",
+    "geopandas>=1.1.4",
+    "localtileserver>=0.11.0",
+    "marimo>=0.23.2",
+    "matplotlib>=3.10.8",
+    "numpy==1.26.4",
+    "pykrige>=1.7.3",
+    "pysheds>=0.5",
+    "seaborn>=0.13.2",
+]
+[tool.marimo.runtime]
+pythonpath = ["src"]
+dependencies = [
+    "auto-mix-prep>=0.2.0",
+    "marimo>=0.23.1",
     "matplotlib>=3.10.7",
     "pandas>=2.3.3",
     "pysheds>=0.5",

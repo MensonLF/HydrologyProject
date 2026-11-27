@@ -1,0 +1,9 @@
+# Ignora tutto...
+*
+
+# ...tranne questi file
+!HydrologyProject.py
+!dtm_plot_templates.py
+!README.md
+!pyproject.toml
+!.gitignore
